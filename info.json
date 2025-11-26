@@ -1,0 +1,8 @@
+{
+    "name": "direct-assembler-effects",
+    "title": "Direct Assembler Effects",
+    "author": "DoubleThought",
+    "version": "0.0.1",
+    "factorio_version": "2.0",
+    "description": "A library mod allowing other mods to easily set a base amount of module effects on crafting machines, mining drills, and labs."
+}

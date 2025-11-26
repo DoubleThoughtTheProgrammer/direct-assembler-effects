@@ -1,0 +1,12 @@
+{
+    "factorio.versions": [
+        {
+            "name": "steam factorio",
+            "factorioPath": "/home/double/.local/share/Steam/steamapps/common/Factorio/bin/x64/factorio"
+        }
+    ],
+    "Lua.workspace.userThirdParty": [
+        "/home/double/.config/Code/User/workspaceStorage/82460eea27cfe7ebfcfcde72340572e5/justarandomgeek.factoriomod-debug/sumneko-3rd"
+    ],
+    "Lua.workspace.checkThirdParty": "ApplyInMemory"
+}
